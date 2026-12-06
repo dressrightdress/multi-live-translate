@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Multi Live Translate",
+  "version": "1.2.0",
+  "description": "여러 언어의 음성을 한국어 자막으로 표시하고 회의 답변 후보를 보여 줍니다.",
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "connection.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
